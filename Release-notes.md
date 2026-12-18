@@ -17,6 +17,20 @@ Aura currently supports Apple Music only. Spotify and other music players are no
 
 ## Download
 
-Download `Aura-v1.0.0-arm64.dmg` and its SHA-256 file from the release assets. Verify the installer, then open the image and drag Aura to Applications. The app is ad-hoc signed and has no Apple notarization. See the README for first-launch and Automation instructions.
+1. [Download Aura](https://github.com/vadimba7/Aura/releases/download/v1.0.0/Aura-v1.0.0-arm64.dmg) and open the DMG.
+2. Drag **Aura** to **Applications**, then eject the disk image.
+3. Open **Aura** from Applications. In Welcome, select **Allow Access** and approve the macOS prompt to control Music.
+
+The app is ad-hoc signed and has no Apple notarization. If macOS blocks Aura on first launch, follow the [Gatekeeper instructions in the README](https://github.com/vadimba7/Aura#first-launch-and-gatekeeper).
+
+### Optional: Verify Download Integrity
+
+Download the [SHA-256 checksum file](https://github.com/vadimba7/Aura/releases/download/v1.0.0/Aura-v1.0.0-arm64.dmg.sha256) and save it in the same folder as the DMG. In Terminal, go to that folder and run:
+
+```sh
+shasum -a 256 -c Aura-v1.0.0-arm64.dmg.sha256
+```
+
+A match returns `Aura-v1.0.0-arm64.dmg: OK`. If verification fails, download the files again from the official release.
 
 Album artwork can occasionally be unavailable for playlist or catalog streams. Playback controls and track information are still available.
