@@ -4,6 +4,8 @@
 
 Aura is a lightweight macOS companion for Apple Music. It puts the current track and playback controls in a floating capsule and runs in the background.
 
+**[Download Aura](https://github.com/vadimba7/Aura/releases/download/v1.0.0/Aura-v1.0.0-arm64.dmg)**
+
 Aura is closed-source freeware for personal use.
 
 ## Why I built Aura
@@ -32,22 +34,25 @@ Aura currently supports Apple Music only. Spotify and other music players are no
 
 ## Install
 
-1. Download `Aura-v1.0.0-arm64.dmg` and `Aura-v1.0.0-arm64.dmg.sha256` from this repository’s Releases page.
-2. In Terminal, go to the folder containing both downloads and verify the checksum.
-
-   ```sh
-   shasum -a 256 -c Aura-v1.0.0-arm64.dmg.sha256
-   ```
-
-   Continue only if the result is `Aura-v1.0.0-arm64.dmg: OK`.
-3. Open the disk image, drag **Aura** to **Applications**, eject the image, and open **Aura** from Applications.
-4. In Welcome, select **Allow Access** and approve the macOS prompt to control Music. You can try the walkthrough or select **Get Started** at any time.
+1. [Download Aura](https://github.com/vadimba7/Aura/releases/download/v1.0.0/Aura-v1.0.0-arm64.dmg) and open the DMG.
+2. Drag **Aura** to **Applications**, then eject the disk image.
+3. Open **Aura** from Applications. In Welcome, select **Allow Access** and approve the macOS prompt to control Music. You can try the walkthrough or select **Get Started** at any time.
 
 ### First Launch and Gatekeeper
 
-The release is ad-hoc signed and has no Apple notarization. macOS may block the first launch. If you trust the official release and have verified its checksum, attempt to open Aura, then go to **System Settings → Privacy & Security** and select **Open Anyway** for Aura if macOS offers it. Review the prompt and approve the exception for Aura. Keep Gatekeeper enabled and follow any restrictions on a managed Mac. [Apple’s first-launch guidance](https://support.apple.com/en-us/102445)
+The release is ad-hoc signed and has no Apple notarization. macOS may block the first launch. If you downloaded Aura from the official release and trust it, attempt to open Aura, then go to **System Settings → Privacy & Security** and select **Open Anyway** for Aura if macOS offers it. Review the prompt and approve the exception for Aura. Keep Gatekeeper enabled and follow any restrictions on a managed Mac. [Apple’s first-launch guidance](https://support.apple.com/en-us/102445)
 
 To review Music access later, open **System Settings → Privacy & Security → Automation** and look for Aura.
+
+### Optional: Verify Download Integrity
+
+Download the [SHA-256 checksum file](https://github.com/vadimba7/Aura/releases/download/v1.0.0/Aura-v1.0.0-arm64.dmg.sha256) and save it in the same folder as the DMG. In Terminal, go to that folder and run:
+
+```sh
+shasum -a 256 -c Aura-v1.0.0-arm64.dmg.sha256
+```
+
+A match returns `Aura-v1.0.0-arm64.dmg: OK`. If verification fails, download the files again from the official release.
 
 ## Screenshots
 
