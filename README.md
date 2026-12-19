@@ -4,7 +4,7 @@
 
 Aura is a lightweight macOS companion for Apple Music. It puts the current track and playback controls in a floating capsule and runs in the background.
 
-**[Download Aura](https://github.com/vadimba7/Aura/releases/download/v1.0.0/Aura-v1.0.0-arm64.dmg)**
+**[Download Aura](https://github.com/vadimba7/Aura/releases/download/v1.1.0/Aura-v1.1.0-arm64.dmg)**
 
 Aura is closed-source freeware for personal use.
 
@@ -24,6 +24,10 @@ My goal was never to replace Apple Music, but to complement it without adding un
 - Use the optional Welcome walkthrough to try the controls with fictional tracks.
 - Open Aura again from Applications to access settings, show the capsule, or enable Launch at Login.
 
+### Hover to Reveal
+
+When the capsule is hidden, move the pointer **up from below into the center of the macOS menu bar**. Aura shows the compact capsule below the menu bar, centered on the display where the pointer entered. Moving sideways along the menu bar keeps Aura hidden. This works on your Mac display and on an iPad used as an extended display with Sidecar.
+
 ## System Requirements
 
 - A Mac with Apple Silicon
@@ -34,7 +38,7 @@ Aura currently supports Apple Music only. Spotify and other music players are no
 
 ## Install
 
-1. [Download Aura](https://github.com/vadimba7/Aura/releases/download/v1.0.0/Aura-v1.0.0-arm64.dmg) and open the DMG.
+1. [Download Aura](https://github.com/vadimba7/Aura/releases/download/v1.1.0/Aura-v1.1.0-arm64.dmg) and open the DMG.
 2. Drag **Aura** to **Applications**, then eject the disk image.
 3. Open **Aura** from Applications. In Welcome, select **Allow Access** and approve the macOS prompt to control Music. You can try the walkthrough or select **Get Started** at any time.
 
@@ -46,13 +50,13 @@ To review Music access later, open **System Settings → Privacy & Security → 
 
 ### Optional: Verify Download Integrity
 
-Download the [SHA-256 checksum file](https://github.com/vadimba7/Aura/releases/download/v1.0.0/Aura-v1.0.0-arm64.dmg.sha256) and save it in the same folder as the DMG. In Terminal, go to that folder and run:
+Download the [SHA-256 checksum file](https://github.com/vadimba7/Aura/releases/download/v1.1.0/Aura-v1.1.0-arm64.dmg.sha256) and save it in the same folder as the DMG. In Terminal, go to that folder and run:
 
 ```sh
-shasum -a 256 -c Aura-v1.0.0-arm64.dmg.sha256
+shasum -a 256 -c Aura-v1.1.0-arm64.dmg.sha256
 ```
 
-A match returns `Aura-v1.0.0-arm64.dmg: OK`. If verification fails, download the files again from the official release.
+A match returns `Aura-v1.1.0-arm64.dmg: OK`. If verification fails, download the files again from the official release.
 
 ## Screenshots
 
